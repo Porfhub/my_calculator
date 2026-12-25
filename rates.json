@@ -7,12 +7,12 @@
     "source_name": "Банк России",
     "source_url": "https://www.cbr.ru/hd_base/keyrate/",
     "source_export_url": "https://www.cbr.ru/DailyInfoWebServ/DailyInfo.asmx",
-    "source_checksum_sha256": "850f545480bad38244a71f2c2341eb10e78cfdc1ac17d83aab264b00f54ef530",
+    "source_checksum_sha256": "6c35babba11d4137deff929eb38ff54b38ac0cf90e1fef3687fee02083c32a3b",
     "payload_checksum_sha256": "d8eecbbc377657bc6e0dfe29a7375f03bbd9a5b0bd96555839fbea4abc332ccf",
     "source_published_at": null,
     "sources": null,
-    "last_successful_fetch_at": "2026-12-24T09:36:58.875Z",
-    "last_attempt_at": "2026-12-24T09:36:58.875Z"
+    "last_successful_fetch_at": "2026-12-25T09:40:18.892Z",
+    "last_attempt_at": "2026-12-25T09:40:18.892Z"
   },
   "key_rate": {
     "value_percent": 14,
@@ -21,6 +21,6 @@
   "cb_rate": 14,
   "source_url": "https://www.cbr.ru/hd_base/keyrate/",
   "effective_from": "2026-07-27",
-  "fetched_at": "2026-12-24T09:36:58.875Z",
+  "fetched_at": "2026-12-25T09:40:18.892Z",
   "status": "ok"
 }
